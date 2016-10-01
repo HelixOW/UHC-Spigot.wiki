@@ -11,7 +11,7 @@ Please note that you can only execute these commands with the permission node: "
 
 * /uhcadmin stopLobbyTimer ~ Stops the lobby countdown until you restart it.
 
-* /uhcadmin build <player> ~ Grants/Revoke buildright for yourself / another player.
+* /uhcadmin build [player] ~ Grants/Revoke buildright for yourself / another player.
 
 * /uhcadmin changeWorld <world> ~ teleport yourself to another world.
 
@@ -42,6 +42,8 @@ Please note that you can only execute these commands with the permission node: "
 
 * /uhcsetup removeRankingArmorstand <rank> ~ remove all Armorstands for the given rank.
 
+* /uhcsetup createHologram [lower] <name> ~ create a new hologram with the given name and a lowered by the given number
+
 ***
 # _**Schematic commands (/schematic)**_
 
@@ -61,8 +63,8 @@ Please note that you can only execute these commands with the permission node: "
 
 The following syntax is : /command ~ Description - permission
 
-* /stats <player> ~ see your / the given player current stats. ~ none 
+* /stats [player] ~ see your / the given player current stats. ~ none 
 
-* /start <time> ~ short the lobby countdown to either 10 seconds if no argument is given or to the time of the argument. ~ uhc.start
+* /start [time] ~ short the lobby countdown to either 10 seconds if no argument is given or to the time of the argument. ~ uhc.start
 
 * /informations ~ see informations about the current scenario ~ none
