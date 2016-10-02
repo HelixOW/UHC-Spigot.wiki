@@ -42,6 +42,8 @@ Please note that you can only execute these commands with the permission node: "
 
 * /uhcsetup removeRankingArmorstand <rank> ~ remove all Armorstands for the given rank.
 
+* /uhcsetup addCrate <name> <rarerity (see below)> <kits> ~ add a new crate which players can obtain
+
 * /uhcsetup createHologram [lower] <name> ~ create a new hologram with the given name and a lowered by the given number
 
 ***
