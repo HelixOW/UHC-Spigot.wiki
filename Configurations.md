@@ -21,6 +21,31 @@ Denied:
 ````````
 
 ***
+### ***___Crates File___***
+The following is only a part of this config. The rest is the same just with other crates!
+````````
+GUI:                             
+  Name: '&5Crates'                    <- sets the name of the inventory to show your crates.
+Open GUI:
+  Name: '&5Crate &7: [crateName]'     <- sets the name of the inventory when a crate is opended.
+Crates: true                          <- indicates if crates are enabled.
+Crate:
+  Item: chest                         <- sets the item to open up the inventory to show your crates.
+  Item Name: '&5Crates'               <- sets the name of this item.
+  Item slot: 4                        <- sets the slot of this item.
+CustomCrates:
+  normal:                             <- the rarerity (do not edit this!).
+    name: normal                      <- the name of the rarerity (edit this instead!).
+    rarerity: NORMAL                  <- the rarerity (you can replace it with other rareritys)
+    item: ender chest                 <- the item of the rarerity to be displayed inside the inventory which shows all your crates.
+    content:
+    - '&aPreview'                     <- a kit called "Preview" in green can be inside this crate. (You've had to add your own kits(from kits.uhc) there).
+    - '&6food_and_life'               <- another kit called "food and life" in gold can be inside this crate.
+    dropChance: 0.1                   <- indicates the chance that this crate drops on a kill (default : 10%) (100% = 1 / 1% = 0.01).
+    color: '&f'                       <- the prefix of this rarerity
+````````
+
+***
 ### ***___Deathmessage File___***
 The following is only a part of this config. The rest is the same just with other messages and reasons!
 ````````
@@ -67,6 +92,14 @@ Kit:
     Block: GOLD_ORE                                 <- the material of the item of the kit inside the inventory to choose your kit.                     
   price: 0                                          <- the price of the kit.
   Contents: 41;0#t@320:a@64;1#t@14:a@64;2#t@278;    <- the items of the kit.
+````````
+***
+### ***___Lobby File___***
+````````
+Lobby: false          <- indicates if players can leave to the lobby with an item (Bungeecord only).
+Item: redstone        <- sets the item to leave to the lobby.
+Item name: '&cLeave'  <- sets the name of this item.
+Item slot: 8          <- sets the slot of this item.
 ````````
 
 ***
