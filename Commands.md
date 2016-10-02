@@ -5,7 +5,7 @@
 The following syntax is : /command ~ Description
 Please note that you can only execute these commands with the permission node: "uhc.admin"
 
-* `/uhcadmin push  ~  Pushes the current stored cache to the backend.`
+* `/uhcadmin giveCrate <crate> <amount> [player]  ~  Gives your or the given player the given amount of the given crates.`
 
 * `/uhcadmin startLobbyTimer ~ Restart the lobby countdown when it has been stopped.`
 
@@ -41,8 +41,6 @@ Please note that you can only execute these commands with the permission node: "
 * ``/uhcsetup createRankingArmorstand <rank> ~ create a new Armorstand to show the player which is on the given rank.``
 
 * ``/uhcsetup removeRankingArmorstand <rank> ~ remove all Armorstands for the given rank.``
-
-* ``/uhcsetup addCrate <name> <rarerity (see below)> <kits> ~ add a new crate which players can obtain``
 
 * ``/uhcsetup createHologram [lower] <name> ~ create a new hologram with the given name and a lowered by the given number``
 
