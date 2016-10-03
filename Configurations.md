@@ -115,6 +115,9 @@ Soup: false                                                                    <
 debugging: true                                                                <- decides if debug messages will be printed out.
 Spawndispersal: 20                                                             <- sets the scattering of the players around the set spawnlocation inside the uhc world.
 Remove Attack Cooldown: true                                                   <- indicates if the pvp will be like 1.8 or not.
+Pregenerate World:
+  enabled: true                                                                <- indicates if the world should be pre-loaded
+  size: 1000                                                                   <- indicates how far the world should be pre-loaded
 Tracker:                                                              
   equip: true                                                                  <- decides if a player will become a compass to track other players when the game starts.
   name: '&dTracker'                                                            <- sets the name of the tracker.
