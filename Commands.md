@@ -7,9 +7,9 @@ Please note that you can only execute these commands with the permission node: "
 
 * `/uhcadmin giveCrate <crate> [player]  ~  Gives your or the given player the given crate.`
 
-* `/uhcadmin startLobbyTimer ~ Restart the lobby countdown when it has been stopped.`
+* `/uhcadmin startLobby ~ Restart the lobby countdown when it has been stopped.`
 
-* `/uhcadmin stopLobbyTimer ~ Stops the lobby countdown until you restart it.`
+* `/uhcadmin stopLobby ~ Stops the lobby countdown until you restart it.`
 
 * `/uhcadmin build [player] ~ Grants/Revoke buildright for yourself / another player.`
 
@@ -33,6 +33,8 @@ Please note that you can only execute these commands with the permission node: "
 * ``/uhcsetup setDeathmatch ~ set the deathmatch spot to your current location.``
 
 * ``/uhcsetup setNether ~ set the nether spot to your current location.``
+
+* ``/uhcsetup setStatsNPC ~ set the stats npc spot to your current location.``
 
 * ``/uhcsetup createArmorstand <team> ~ create a new Armorstand to join the given team.``
 
