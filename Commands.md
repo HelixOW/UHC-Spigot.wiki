@@ -36,6 +36,8 @@ Please note that you can only execute these commands with the permission node: "
 
 * ``/uhcsetup setStatsNPC ~ set the stats npc spot to your current location.``
 
+* ``/uhcsetup manageScenarios ~ enable/disable scenarios.``
+
 * ``/uhcsetup createArmorstand <team> ~ create a new Armorstand to join the given team.``
 
 * ``/uhcsetup removeArmorstand <team> ~ remove all Armorstands for the given team.``
