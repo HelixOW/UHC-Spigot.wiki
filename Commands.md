@@ -5,7 +5,7 @@
 The following syntax is : /command ~ Description
 Please note that you can only execute these commands with the permission node: "uhc.admin"
 
-* `/uhcadmin giveCrate <crate> [player]  ~  Gives your or the given player the given crate.`
+* `/uhcadmin dropCrate <crate> [player]  ~  Gives your or the given player the given crate.`
 
 * `/uhcadmin startLobby ~ Restart the lobby countdown when it has been stopped.`
 
