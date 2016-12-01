@@ -24,3 +24,14 @@ I know, I know a bit childish to say that, but thanks for interesting in my UHC 
     > When everything is right this message should appear in chat:
         [![msg3](https://i.gyazo.com/dab5802c19715eef6e316c32ecffd32f.png)](https://gyazo.com/dab5802c19715eef6e316c32ecffd32f)
 5. Congrats, you've successfully created the lobby schematic.
+
+***
+
+## Placeholders for holograms
+* `[player]` for the name of the player
+* `[kills]` to show the kills of the player
+* `[deaths]` to show the deaths of the player
+* `[coins]` to show the coins of the player
+* `[rank]` to show the rank of the player
+* `show [kits]` to show the kits the player has
+* `[scenario]` for the played scenario (when scenarios are enabled)
