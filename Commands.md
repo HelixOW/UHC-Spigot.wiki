@@ -17,7 +17,7 @@ Please note that you can only execute these commands with the permission node: "
 
 * `/uhcadmin loadWorld <world> ~ load/create the world. (You have to load world first before you can join into it).`
 
-* `/uhcadmin createKit <name> <block> <slot> <price> ~ create a new kit with the given parameters.`
+* `/uhcadmin createKit <name> <block> <price> ~ create a new kit with the given parameters.`
 
 
 ***
