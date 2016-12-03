@@ -11,6 +11,8 @@ Please note that you can only execute these commands with the permission node: "
 
 * `/uhcadmin stopLobby ~ Stops the lobby countdown until you restart it.`
 
+* `/uhcadmin worlds ~ Lists all active worlds.`
+
 * `/uhcadmin build [player] ~ Grants/Revoke buildright for yourself / another player.`
 
 * `/uhcadmin changeWorld <world> ~ teleport yourself to another world.`
@@ -67,8 +69,10 @@ Please note that you can only execute these commands with the permission node: "
 
 The following syntax is : /command ~ Description - permission
 
-* ``/stats [player] ~ see your / the given player current stats. ~ none ``
+* `/stats [player] ~ see your / the given player current stats. ~ none `
 
-* ``/start [time] ~ short the lobby countdown to either 10 seconds if no argument is given or to the time of the argument. ~ uhc.start``
+* `/start [time] ~ short the lobby countdown to either 10 seconds if no argument is given or to the time of the argument. ~ uhc.start`
 
-* ``/informations ~ see informations about the current scenario ~ none``
+* `/informations ~ see informations about the current scenario ~ none`
+
+* `/ranks ~ Lists ranks and how to achieve them.`
